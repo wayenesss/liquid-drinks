@@ -3,150 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#c1ed48">
-  <meta name="description" content="LIQUID. Cinq saveurs, un seul flow. Découvrez les boissons en briques de 350 ml, disponibles exclusivement en distributeurs automatiques.">
-  <title>LIQUID. — Keep your flow.</title>
+  <meta name="theme-color" content="#c9ee66">
+  <meta name="description" content="LIQUID, cinq saveurs en briques de 350 ml. Retrouvez nos boissons exclusivement dans les distributeurs automatiques LIQUID.">
+  <title>LIQUID. — Find your flow</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Shrikhand&display=swap" rel="stylesheet">
-  <link rel="icon" href="assets/app-icon-192.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/app-icon-192.png">
+  <link rel="stylesheet" href="liquid-v3.css?v=4">
+  <script defer src="liquid-v3.js?v=4"></script>
 </head>
 <body>
-  <a href="#main" class="skip-link">Aller au contenu</a>
-  <div class="top-ribbon">✳ &nbsp; FIVE FLAVORS. ONE FLOW. &nbsp; ✳ &nbsp; EXCLUSIVEMENT EN DISTRIBUTEURS AUTOMATIQUES &nbsp; ✳</div>
-  <header class="site-header" id="top">
+  <a class="skip" href="#content">Aller au contenu</a>
+  <div class="announcement">✳ &nbsp; FIVE FLAVORS. ONE FLOW. &nbsp; ✳ &nbsp; EXCLUSIVEMENT EN DISTRIBUTEURS AUTOMATIQUES</div>
+  <header class="header" id="top">
     <div class="wrap header-inner">
-      <a class="brand" href="#accueil" aria-label="LIQUID, accueil">LIQUID<span>.</span></a>
-      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
-        <a href="#saveurs">LES SAVEURS</a>
-        <a href="#concept">LE CONCEPT</a>
-        <a href="#distributeurs">DISTRIBUTEURS</a>
-        <a href="#histoire">NOTRE UNIVERS</a>
-        <a href="#faq">FAQ</a>
+      <a href="#home" class="logo" aria-label="LIQUID, accueil">LIQUID<span>.</span></a>
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#boissons">LES BOISSONS</a><a href="#distributeurs">DISTRIBUTEURS</a><a href="#marque">LA MARQUE</a><a href="#questions">FAQ</a>
       </nav>
-      <a class="nav-cta" href="#distributeurs">OÙ TROUVER LIQUID <span>↗</span></a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="header-action" href="#distributeurs">OÙ NOUS TROUVER <span>↗</span></a>
+      <button id="menu-button" class="menu-button" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
     </div>
   </header>
-
-  <main id="main">
-    <section class="hero" id="accueil" aria-labelledby="hero-heading">
-      <div class="wrap">
-        <div class="hero-topline"><span><span class="pulse-dot"></span> YOUR ENERGY. YOUR RULES.</span><span>350 ML OF PURE ATTITUDE. ↗</span></div>
-        <div class="hero-title-grid">
-          <h1 id="hero-heading">KEEP YOUR<br><em>FLOW.</em><span class="heading-star">✳</span></h1>
-          <div class="hero-side"><span class="vertical-tag">LIQUID. / 001</span><p>CINQ PERSONNALITÉS.<br>UN SEUL FLOW.<br><strong>À TOI DE JOUER.</strong></p><a class="round-link" href="#saveurs">DÉCOUVRIR LES SAVEURS <span>↘</span></a></div>
-        </div>
-        <div class="lineup-stage" aria-label="Les cinq briques originales LIQUID">
-          <div class="stage-light"></div>
-          <div class="stage-upper"></div>
-          <span class="stage-stamp">GOOD<br>VIBES<br>ONLY<span>✳</span></span>
-          <div class="lineup-packs">
-            <img class="pack pack-water" src="assets/products/water.png" width="408" height="612" alt="Brique bleue LIQUID Pure Water, 350 ml">
-            <img class="pack pack-peach" src="assets/products/peach.png" width="307" height="732" alt="Brique orange LIQUID White Peach Elderflower, 350 ml">
-            <img class="pack pack-strawberry" src="assets/products/strawberry.png" width="308" height="732" alt="Brique rouge LIQUID Strawberry Rhubarb, 350 ml">
-            <img class="pack pack-apple" src="assets/products/apple.png" width="307" height="732" alt="Brique verte LIQUID Apple Cucumber, 350 ml">
-            <img class="pack pack-watermelon" src="https://seanvnng.github.io/liquid-drinks/assets/products/watermelon.png" data-fallback="assets/products/watermelon-fallback.jpg" alt="Brique rouge et verte LIQUID Watermelon Kiwi, 350 ml">
+  <main id="content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="wrap hero-wrap">
+        <div class="hero-kicker"><span>YOUR ENERGY. YOUR RULES.</span><span>THE ORIGINAL LIQUID LINEUP / 350 ML</span></div>
+        <div class="hero-heading"><div><span class="mini">✳ &nbsp; HYDRATION, BUT MAKE IT YOURS</span><h1 id="hero-title">FIND YOUR<br><em>FLOW.</em></h1></div><div class="hero-blurb"><p>CINQ SAVEURS.<br>CINQ PERSONNALITÉS.<br><b>UN MÊME FLOW.</b></p><a class="pill dark" href="#boissons">DÉCOUVRIR LA GAMME <span>↘</span></a></div></div>
+        <div class="showcase" aria-label="Les cinq briques originales LIQUID">
+          <div class="showcase-line showcase-top"></div>
+          <span class="showcase-corner">LIQUID™ / THE LINEUP</span>
+          <div class="showcase-row">
+            <img class="bottle water" src="assets/products/water.png" width="408" height="612" alt="Brique LIQUID Pure Water, bleue">
+            <img class="bottle peach" src="assets/products/peach.png" width="307" height="732" alt="Brique LIQUID Pêche blanche et fleur de sureau, orange">
+            <img class="bottle strawberry" src="assets/products/strawberry.png" width="308" height="732" alt="Brique LIQUID Fraise et rhubarbe, rouge">
+            <img class="bottle apple" src="assets/products/apple.png" width="307" height="732" alt="Brique LIQUID Pomme et concombre, verte">
+            <img class="bottle melon cutout" src="assets/products/watermelon-fallback.jpg" width="307" height="732" alt="Brique LIQUID Pastèque et kiwi, rouge et verte">
           </div>
-          <div class="stage-lower"></div>
-          <span class="stage-index">01 — 05 / THE ORIGINAL LINE-UP</span>
+          <div class="showcase-line showcase-bottom"></div>
         </div>
-        <div class="hero-foot"><span>FIND YOUR FLAVOR. <b>FIND YOUR FLOW.</b></span><span class="hero-foot-right">PAS DE BOUTIQUE EN LIGNE — RETROUVE-NOUS EN DISTRIBUTEURS AUTOMATIQUES <span>↗</span></span></div>
+        <div class="hero-end"><strong>KEEP YOUR FLOW. ✳</strong><span>LES BOISSONS LIQUID SONT VENDUES UNIQUEMENT VIA NOS DISTRIBUTEURS.</span></div>
       </div>
     </section>
+    <div class="marquee" aria-hidden="true"><div>FULL FLAVOR. FULL SEND. &nbsp; ✳ &nbsp; YOUR ENERGY. YOUR RULES. &nbsp; ✳ &nbsp; FIVE FLAVORS. ONE FLOW. &nbsp; ✳ &nbsp; FULL FLAVOR. FULL SEND. &nbsp; ✳ &nbsp;</div></div>
 
-    <div class="ticker" aria-hidden="true"><div>FULL FLAVOR. FULL SEND. <span>✳</span> YOUR ENERGY. YOUR RULES. <span>✳</span> KEEP YOUR FLOW. <span>✳</span> FULL FLAVOR. FULL SEND. <span>✳</span> YOUR ENERGY. YOUR RULES. <span>✳</span></div></div>
-
-    <section class="flavors-section section-pad" id="saveurs" aria-labelledby="flavors-heading">
-      <div class="wrap">
-        <div class="section-top"><span class="kicker">01 / THE LINE-UP</span><span class="mini-index">350 ML EACH. 100% LIQUID.</span></div>
-        <div class="section-heading split-heading"><h2 id="flavors-heading">PICK YOUR<br><em>PERSONALITY.</em></h2><p>Cinq saveurs. Cinq couleurs. Le même logo, les vraies briques LIQUID et une seule question : <strong>laquelle est ton flow ?</strong></p></div>
-        <div class="flavor-gallery">
-          <article class="flavor-card" style="--flavor:#1188d7;--card-bg:#cfeafb">
-            <div class="card-img"><span class="card-number">01 / 05</span><img src="assets/products/water.png" loading="lazy" alt="LIQUID Pure Water"><span class="card-mark">↗</span></div>
-            <div class="card-meta"><div><small>KEEP IT CLEAN.</small><h3>PURE WATER</h3></div><span class="card-volume">350 ML</span></div>
-          </article>
-          <article class="flavor-card" style="--flavor:#ec8b3c;--card-bg:#fbe2c0">
-            <div class="card-img"><span class="card-number">02 / 05</span><img src="assets/products/peach.png" loading="lazy" alt="LIQUID White Peach Elderflower"><span class="card-mark">↗</span></div>
-            <div class="card-meta"><div><small>SOFT FRUIT. FRESH PERSPECTIVE.</small><h3>WHITE PEACH<br>ELDERFLOWER</h3></div><span class="card-volume">350 ML</span></div>
-          </article>
-          <article class="flavor-card" style="--flavor:#c81436;--card-bg:#f4c2cc">
-            <div class="card-img"><span class="card-number">03 / 05</span><img src="assets/products/strawberry.png" loading="lazy" alt="LIQUID Strawberry Rhubarb"><span class="card-mark">↗</span></div>
-            <div class="card-meta"><div><small>BRIGHT FRUIT. BOLD MOVES.</small><h3>STRAWBERRY<br>RHUBARB</h3></div><span class="card-volume">350 ML</span></div>
-          </article>
-          <article class="flavor-card" style="--flavor:#4e9a23;--card-bg:#d4efad">
-            <div class="card-img"><span class="card-number">04 / 05</span><img src="assets/products/apple.png" loading="lazy" alt="LIQUID Apple Cucumber"><span class="card-mark">↗</span></div>
-            <div class="card-meta"><div><small>FRESH THINKING.</small><h3>APPLE<br>CUCUMBER</h3></div><span class="card-volume">350 ML</span></div>
-          </article>
-          <article class="flavor-card" style="--flavor:#e53152;--card-bg:#f7d8b8">
-            <div class="card-img"><span class="card-number">05 / 05</span><img src="https://seanvnng.github.io/liquid-drinks/assets/products/watermelon.png" data-fallback="assets/products/watermelon-fallback.jpg" loading="lazy" alt="LIQUID Watermelon Kiwi"><span class="card-mark">↗</span></div>
-            <div class="card-meta"><div><small>JUICY FRUIT. FRESH FLOW.</small><h3>WATERMELON<br>KIWI</h3></div><span class="card-volume">350 ML</span></div>
-          </article>
-        </div>
-        <div class="gallery-footer"><span>✳ LES SAVEURS SONT PRÉSENTÉES À TITRE DE GAMME, PAS COMME DES ARTICLES COMMANDABLES EN LIGNE.</span><a href="#concept">COMMENT ÇA MARCHE ? <span>↗</span></a></div>
+    <section class="drinks section" id="boissons" aria-labelledby="drinks-title"><div class="wrap">
+      <div class="section-overline"><span>01 — LA COLLECTION</span><span>FIND YOUR FAVORITE ✳</span></div>
+      <div class="section-heading"><h2 id="drinks-title">5 FLAVORS.<br><em>1 FLOW.</em></h2><p>Les vraies briques LIQUID. Leurs couleurs, leur logo, leur personnalité. <b>Choisis ta vibe.</b></p></div>
+      <div class="product-grid">
+        <article class="product" style="--color:#bce5fd;--accent:#077bc0"><div class="product-art"><span class="product-nb">01 / 05</span><img src="assets/products/water.png" alt="LIQUID Pure Water" loading="lazy"><span class="art-arrow">↗</span></div><div class="product-info"><span>350 ML · KEEP IT CLEAN</span><h3>PURE WATER</h3></div></article>
+        <article class="product" style="--color:#ffdcad;--accent:#e98230"><div class="product-art"><span class="product-nb">02 / 05</span><img src="assets/products/peach.png" alt="LIQUID White Peach Elderflower" loading="lazy"><span class="art-arrow">↗</span></div><div class="product-info"><span>350 ML · SOFT & SUNNY</span><h3>WHITE PEACH<br>ELDERFLOWER</h3></div></article>
+        <article class="product" style="--color:#f3b7c8;--accent:#c91649"><div class="product-art"><span class="product-nb">03 / 05</span><img src="assets/products/strawberry.png" alt="LIQUID Strawberry Rhubarb" loading="lazy"><span class="art-arrow">↗</span></div><div class="product-info"><span>350 ML · BOLD & BRIGHT</span><h3>STRAWBERRY<br>RHUBARB</h3></div></article>
+        <article class="product" style="--color:#ceefa7;--accent:#529c27"><div class="product-art"><span class="product-nb">04 / 05</span><img src="assets/products/apple.png" alt="LIQUID Apple Cucumber" loading="lazy"><span class="art-arrow">↗</span></div><div class="product-info"><span>350 ML · EXTRA FRESH</span><h3>APPLE<br>CUCUMBER</h3></div></article>
+        <article class="product" style="--color:#f8ccb1;--accent:#df3a51"><div class="product-art"><span class="product-nb">05 / 05</span><img class="cutout" src="assets/products/watermelon-fallback.jpg" alt="LIQUID Watermelon Kiwi" loading="lazy"><span class="art-arrow">↗</span></div><div class="product-info"><span>350 ML · JUICY ENERGY</span><h3>WATERMELON<br>KIWI</h3></div></article>
       </div>
-    </section>
+      <div class="collection-foot"><span>✳ LE SITE PRÉSENTE LA GAMME — AUCUN ACHAT EN LIGNE.</span><a href="#distributeurs">COMMENT LES TROUVER ? <span>↗</span></a></div>
+    </div></section>
 
-    <section class="flavor-spotlight" id="concept" aria-labelledby="spotlight-heading">
-      <div class="wrap">
-        <div class="section-top"><span class="kicker">02 / FIND YOUR FAVORITE</span><span class="mini-index">A DIFFERENT KIND OF REFRESH.</span></div>
-        <div class="spotlight-grid">
-          <div class="spotlight-stage" id="spotlight-stage"><div class="spotlight-ring"></div><span class="spotlight-label">CHOOSE YOUR<br>OWN FLOW.</span><img id="spotlight-image" src="assets/products/water.png" alt="LIQUID Pure Water"><span class="spotlight-decoration">✳</span></div>
-          <div class="spotlight-info">
-            <span class="eyebrow">01 / 05 — THE FLAVOR SELECTOR</span>
-            <h2 id="spotlight-heading">WHAT'S<br>YOUR <em>FLOW?</em></h2>
-            <div class="spotlight-description"><span id="spotlight-index">01 / 05</span><div><h3 id="spotlight-name">PURE WATER</h3><p id="spotlight-text">La version la plus simple du flow : fraîche, directe et toujours prête à t'accompagner.</p></div></div>
-            <div class="flavor-selector" role="group" aria-label="Choisir une saveur">
-              <button type="button" class="swatch selected" data-select="0" style="--swatch:#1598df" aria-label="Pure Water" aria-pressed="true"><span>01</span></button>
-              <button type="button" class="swatch" data-select="1" style="--swatch:#f6a149" aria-label="White Peach Elderflower" aria-pressed="false"><span>02</span></button>
-              <button type="button" class="swatch" data-select="2" style="--swatch:#d81a48" aria-label="Strawberry Rhubarb" aria-pressed="false"><span>03</span></button>
-              <button type="button" class="swatch" data-select="3" style="--swatch:#6fb229" aria-label="Apple Cucumber" aria-pressed="false"><span>04</span></button>
-              <button type="button" class="swatch" data-select="4" style="--swatch:#ed5352" aria-label="Watermelon Kiwi" aria-pressed="false"><span>05</span></button>
-            </div>
-            <div class="spotlight-controls"><button type="button" id="prev-flavor" aria-label="Saveur précédente">←</button><button type="button" id="next-flavor" aria-label="Saveur suivante">→</button><span>EXCLUSIVEMENT EN DISTRIBUTEURS AUTOMATIQUES</span></div>
-          </div>
-        </div>
+    <section class="vending" id="distributeurs" aria-labelledby="vending-title"><div class="wrap vending-grid">
+      <div class="vending-copy"><span class="eyebrow">02 — NOT YOUR ORDINARY SHOP</span><h2 id="vending-title">NO CART.<br>JUST <em>FLOW.</em></h2><p class="lead">LIQUID se vend <b>uniquement dans des distributeurs automatiques.</b> Tu choisis ta boisson directement à la machine. Pas de paiement ni de commande sur ce site.</p>
+        <div class="vending-steps"><div><b>01</b><span>REPÈRE UN DISTRIBUTEUR LIQUID.</span></div><div><b>02</b><span>CHOISIS TA BRIQUE PARMI LES CINQ SAVEURS.</span></div><div><b>03</b><span>RÉCUPÈRE TA BOISSON. KEEP YOUR FLOW.</span></div></div>
+        <div class="station-note"><span>↗</span><p><strong>ADRESSES DES DISTRIBUTEURS</strong><br>Les emplacements seront affichés ici dès qu'ils seront confirmés. Aucune fausse adresse, aucun faux prix.</p></div>
       </div>
-    </section>
+      <div class="vending-visual"><span class="visual-label">THE LIQUID STATION ✳</span><img src="assets/vending-machine.svg" loading="lazy" width="500" height="700" alt="Illustration du concept de distributeur automatique LIQUID"><span class="visual-caption">VISUEL DE CONCEPT · IMPLANTATIONS À CONFIRMER</span></div>
+    </div></section>
 
-    <section class="vending-section" id="distributeurs" aria-labelledby="vending-heading">
-      <div class="wrap vending-grid">
-        <div class="vending-copy"><span class="kicker">03 / THE LIQUID WAY</span><h2 id="vending-heading">NO SHOP.<br>NO CART.<br><em>JUST FLOW.</em></h2><p class="vending-lead">LIQUID se vend <strong>uniquement dans des distributeurs automatiques.</strong> Pas de commande sur ce site : tes boissons t'attendent directement à la machine.</p><div class="vending-pill"><span>✳</span> 5 SAVEURS · BRIQUES 350 ML</div><div class="availability-note"><span class="note-icon">↗</span><div><strong>OÙ SONT LES DISTRIBUTEURS ?</strong><p>Les adresses des machines ne sont pas encore publiées ici. On n'affiche aucun emplacement fictif : la liste sera ajoutée lorsqu'elle sera confirmée.</p></div></div></div>
-        <div class="vending-art"><div class="machine-halo"></div><span class="machine-top">THE FLOW STATION <span>↗</span></span><img src="assets/vending-machine.svg" width="500" height="700" alt="Illustration d'un distributeur automatique LIQUID avec les cinq saveurs"><span class="concept-caption">VISUEL DE CONCEPT · INSTALLATIONS À CONFIRMER</span><div class="machine-stamp">FIND<br>YOUR<br>FLOW. ✳</div></div>
-      </div>
-    </section>
+    <section class="about section" id="marque" aria-labelledby="about-title"><div class="wrap"><div class="section-overline"><span>03 — OUR UNIVERSE</span><span>100% ORIGINAL. 100% LIQUID.</span></div><h2 id="about-title">YOUR ENERGY.<br>YOUR RULES.<br><em>YOUR FLOW.</em></h2><div class="about-bottom"><span class="about-star">✳</span><p>LIQUID, c'est cinq personnalités réunies dans une collection qui ne ressemble à aucune autre. Des couleurs franches, des saveurs qui ont du caractère, et une brique à emporter dans chaque aventure.</p></div></div></section>
 
-    <section class="how-section section-pad" aria-labelledby="how-heading">
-      <div class="wrap"><div class="section-top"><span class="kicker">04 / SIMPLE AS THAT</span><span class="mini-index">THE 3-STEP FLOW.</span></div><div class="section-heading"><h2 id="how-heading">SPOT IT.<br><em>SIP IT.</em> GO.</h2></div>
-        <div class="steps-grid">
-          <article class="step"><span>01 <b>↗</b></span><div class="step-icon">⌖</div><h3>REPÈRE<br>LA MACHINE.</h3><p>Rends-toi à un distributeur LIQUID lorsque les points de vente seront annoncés.</p></article>
-          <article class="step"><span>02 <b>✳</b></span><div class="step-icon">◉</div><h3>CHOISIS<br>TA SAVEUR.</h3><p>Bleu, orange, rouge, vert ou pastèque-kiwi : choisis ta brique directement au distributeur.</p></article>
-          <article class="step"><span>03 <b>↗</b></span><div class="step-icon">↗</div><h3>KEEP<br>YOUR FLOW.</h3><p>Récupère ta boisson et reprends ta journée. C'est tout l'esprit LIQUID.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="story-section" id="histoire" aria-labelledby="story-heading">
-      <div class="wrap story-inner"><div class="story-top"><span class="kicker">05 / NOT JUST A DRINK</span><span>EST. YOUR NEXT MOVE.</span></div><h2 id="story-heading">YOUR ENERGY.<br>YOUR RULES.<br><em>YOUR FLOW.</em></h2><div class="story-bottom"><span class="big-asterisk">✳</span><p>LIQUID, c'est cinq identités fortes, des briques impossibles à confondre et une idée simple : une boisson qui suit ton rythme, pas l'inverse.<br><br><strong>On garde la couleur. On garde le mouvement. On garde le flow.</strong></p></div></div>
-    </section>
-
-    <section class="faq-section section-pad" id="faq" aria-labelledby="faq-heading">
-      <div class="wrap faq-grid"><div><span class="kicker">06 / GOOD TO KNOW</span><h2 id="faq-heading">ANY<br><em>QUESTIONS?</em></h2><p class="faq-lead">Tout ce qu'il faut savoir avant de choisir ta prochaine brique.</p></div>
-      <div class="faqs">
-        <details><summary>Est-ce qu'on peut commander sur le site ? <span>+</span></summary><p>Non. LIQUID est vendu exclusivement par des distributeurs automatiques. Ce site est une vitrine pour découvrir les saveurs et la marque.</p></details>
-        <details><summary>Où trouver les distributeurs ? <span>+</span></summary><p>La liste des emplacements n'est pas encore confirmée sur ce site. Les adresses officielles seront publiées ici lorsqu'elles seront disponibles.</p></details>
-        <details><summary>Quel est le prix d'une brique LIQUID ? <span>+</span></summary><p>Les tarifs ne sont pas encore indiqués sur le site. Ils seront communiqués sur les distributeurs lors de la mise en vente.</p></details>
-        <details><summary>Quelles sont les saveurs proposées ? <span>+</span></summary><p>Pure Water, White Peach / Elderflower, Strawberry / Rhubarb, Apple / Cucumber et Watermelon / Kiwi. Toutes les briques présentées sont au format 350 ml.</p></details>
-        <details><summary>Où voir la composition et les valeurs nutritionnelles ? <span>+</span></summary><p>Ces informations devront être confirmées à partir des étiquettes finales avant toute commercialisation. Elles ne sont pas inventées sur ce site.</p></details>
-      </div></div>
-    </section>
+    <section class="faq section" id="questions" aria-labelledby="faq-title"><div class="wrap faq-layout"><div><span class="eyebrow">04 — NEED TO KNOW</span><h2 id="faq-title">GOOD<br><em>QUESTIONS.</em></h2><p>Les réponses avant de partir à la recherche de ton prochain flow.</p></div><div class="faq-list">
+      <details><summary>Où acheter LIQUID ? <span>+</span></summary><p>Exclusivement dans les distributeurs automatiques LIQUID. Il n'y a pas de boutique en ligne.</p></details>
+      <details><summary>Où sont les distributeurs ? <span>+</span></summary><p>Les emplacements exacts ne sont pas encore confirmés sur ce site. Ils seront ajoutés lorsqu'ils seront disponibles.</p></details>
+      <details><summary>Combien coûte une boisson ? <span>+</span></summary><p>Les prix ne sont pas encore publiés ici. Ils seront affichés sur les distributeurs au moment de la vente.</p></details>
+      <details><summary>Quelles sont les saveurs ? <span>+</span></summary><p>Pure Water, White Peach / Elderflower, Strawberry / Rhubarb, Apple / Cucumber et Watermelon / Kiwi. La collection présentée est au format 350 ml.</p></details>
+      <details><summary>Et la composition nutritionnelle ? <span>+</span></summary><p>Les ingrédients et les informations nutritionnelles devront être confirmés sur les étiquettes finales. Nous n'affichons pas de valeurs inventées.</p></details>
+    </div></div></section>
   </main>
-
-  <footer class="footer"><div class="wrap">
-    <div class="footer-main"><div><a href="#accueil" class="footer-logo">LIQUID<span>.</span></a><p>FIVE FLAVORS. ONE FLOW.<br>UNIQUE EN DISTRIBUTEURS AUTOMATIQUES.</p></div><div class="footer-nav"><a href="#saveurs">LES SAVEURS ↗</a><a href="#distributeurs">LES DISTRIBUTEURS ↗</a><a href="#histoire">NOTRE UNIVERS ↗</a><a href="#faq">FAQ ↗</a></div></div>
-    <div class="footer-bottom"><span>© <span id="year">2026</span> LIQUID. · KEEP YOUR FLOW.</span><span>VISUELS PRODUITS ORIGINAUX · SITE VITRINE · AUCUN ACHAT EN LIGNE</span><a href="#top">BACK TO TOP ↑</a></div>
-  </div></footer>
+  <footer class="footer"><div class="wrap"><div class="footer-main"><div><a class="footer-logo" href="#top">LIQUID<span>.</span></a><p>FIVE FLAVORS. ONE FLOW.<br>UNIQUEMENT EN DISTRIBUTEURS AUTOMATIQUES.</p></div><div class="footer-links"><a href="#boissons">LES SAVEURS ↗</a><a href="#distributeurs">DISTRIBUTEURS ↗</a><a href="#marque">LA MARQUE ↗</a><a href="#questions">FAQ ↗</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> LIQUID. · FIND YOUR FLOW.</span><span>SITE VITRINE · AUCUN ACHAT EN LIGNE</span><a href="#top">BACK TO TOP ↑</a></div></div></footer>
 </body>
 </html>
