@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f5ee" />
+  <meta name="description" content="Découvrez LIQUID : une collection de cinq boissons aux saveurs colorées. Explorez les bouteilles, les prix et les goûts dans notre boutique vitrine." />
+  <meta property="og:title" content="LIQUID. — Find your flow" />
+  <meta property="og:description" content="Cinq saveurs. Une seule envie : trouver ton flow." />
+  <meta property="og:type" content="website" />
+  <title>LIQUID. — Find your flow</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="announcement"><span class="announcement-star" aria-hidden="true">✳</span> BIENVENUE DANS L'UNIVERS LIQUID. <span aria-hidden="true">✳</span> LA COLLECTION EST LÀ</div>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="LIQUID, accueil">LIQUID<span class="brand-dot">.</span></a>
+      <button class="mobile-nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#boissons">Les boissons</a>
+        <a href="#tarifs">Les prix</a>
+        <a href="#pack">Le pack découverte</a>
+        <a href="#histoire">Notre univers</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="cart-trigger" type="button" aria-label="Ouvrir le panier, 0 article" aria-controls="cart-drawer" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+        <span>Panier</span><span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-panel">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✳</span> LES BOISSONS QUI ONT DU PEPS</span>
+          <h1 id="hero-title">LE GOÛT<br />A DU <span class="hero-italic">FLOW.</span></h1>
+          <p>Des saveurs qui sortent du lot, des couleurs qui donnent envie. À chaque humeur, sa bouteille LIQUID.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#boissons">Découvrir les saveurs <span aria-hidden="true">↗</span></a><span class="hero-small">5 saveurs à explorer<br />350 ml par bouteille</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustrations 2D de trois bouteilles LIQUID aux goûts fruités">
+          <div class="hero-orbit hero-orbit-one"></div><div class="hero-orbit hero-orbit-two"></div>
+          <span class="art-label art-label-top">GOOD MOOD<br />ONLY <span aria-hidden="true">✳</span></span>
+          <img class="hero-bottle hero-bottle-left" src="assets/bottles/white-peach.svg" alt="Bouteille LIQUID Pêche blanche et fleur de sureau" width="400" height="820" fetchpriority="high" />
+          <img class="hero-bottle hero-bottle-back" src="assets/bottles/apple-cucumber.svg" alt="Bouteille LIQUID Pomme et concombre" width="400" height="820" />
+          <img class="hero-bottle hero-bottle-front" src="assets/bottles/strawberry.svg" alt="Bouteille LIQUID Fraise et rhubarbe" width="400" height="820" fetchpriority="high" />
+          <span class="hero-sticker">100%<br /><small>VIBES</small></span>
+          <span class="art-label art-label-bottom">FIND YOUR FLOW. ↗</span>
+        </div>
+      </div>
+      <div class="hero-underbar"><span>GOOD TASTE, GOOD ENERGY.</span><span class="underbar-symbol" aria-hidden="true">✳</span><span>UNE SAVEUR POUR CHAQUE MOOD.</span><span class="underbar-symbol" aria-hidden="true">✳</span><span>LIQUID. LIQUID. LIQUID.</span></div>
+    </section>
+
+    <section class="catalog shell section-space" id="boissons" aria-labelledby="boissons-title">
+      <div class="section-topline"><span class="section-kicker"><span aria-hidden="true">●</span> LA COLLECTION / 01</span><span class="section-aside">LE BON GOÛT SE DÉCLINE EN 5 COULEURS.</span></div>
+      <div class="catalog-heading"><div><h2 id="boissons-title">TROUVE<br />TA <em>SAVEUR.</em></h2><p>Plutôt fruité, léger ou ultra frais ? Trouve le LIQUID qui te ressemble.</p></div><div class="catalog-counter">05 <span>GOÛTS<br />DIFFÉRENTS</span></div></div>
+      <div class="filters" role="group" aria-label="Filtrer les boissons">
+        <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">Toutes les saveurs <span>05</span></button>
+        <button type="button" class="filter-chip" data-filter="fruite" aria-pressed="false">Fruité <span>03</span></button>
+        <button type="button" class="filter-chip" data-filter="frais" aria-pressed="false">Ultra frais <span>01</span></button>
+        <button type="button" class="filter-chip" data-filter="nature" aria-pressed="false">Nature <span>01</span></button>
+      </div>
+      <div class="products-grid" id="products-grid">
+        <article class="product-card" data-category="fruite" data-product="strawberry" style="--product-bg:#f9c7ce;--product-accent:#d63e64;--product-ink:#261719;">
+          <div class="product-picture"><span class="product-flag">FRUITÉ & PUNCHY</span><img src="assets/bottles/strawberry.svg" alt="Illustration 2D de la bouteille Fraise Rhubarbe" loading="lazy" width="400" height="820" /><button type="button" class="quick-view" data-details="strawberry" aria-label="Voir les détails de Fraise & Rhubarbe">↗</button></div>
+          <div class="product-meta"><div><span class="product-volume">LIQUID. / 350 ML</span><h3>Fraise <span>&</span> Rhubarbe</h3><span class="product-note">Doux, acidulé, vibrant.</span></div><span class="product-price">2,90 €</span></div>
+          <button type="button" class="add-button" data-add="strawberry">Ajouter au panier <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="product-card" data-category="fruite" data-product="watermelon" style="--product-bg:#f7d1b4;--product-accent:#d95c63;--product-ink:#271b17;">
+          <div class="product-picture"><span class="product-flag">SUMMER MOOD</span><img src="assets/bottles/watermelon-kiwi.svg" alt="Illustration 2D de la bouteille Pastèque Kiwi" loading="lazy" width="400" height="820" /><button type="button" class="quick-view" data-details="watermelon" aria-label="Voir les détails de Pastèque & Kiwi">↗</button></div>
+          <div class="product-meta"><div><span class="product-volume">LIQUID. / 350 ML</span><h3>Pastèque <span>&</span> Kiwi</h3><span class="product-note">Juteux, vif, ensoleillé.</span></div><span class="product-price">2,90 €</span></div>
+          <button type="button" class="add-button" data-add="watermelon">Ajouter au panier <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="product-card" data-category="fruite" data-product="peach" style="--product-bg:#ffddc6;--product-accent:#ee817e;--product-ink:#39221d;">
+          <div class="product-picture"><span class="product-flag">SOFT & SUNNY</span><img src="assets/bottles/white-peach.svg" alt="Illustration 2D de la bouteille Pêche blanche et fleur de sureau" loading="lazy" width="400" height="820" /><button type="button" class="quick-view" data-details="peach" aria-label="Voir les détails de Pêche Blanche & Sureau">↗</button></div>
+          <div class="product-meta"><div><span class="product-volume">LIQUID. / 350 ML</span><h3>Pêche <span>&</span> Sureau</h3><span class="product-note">Floral, délicat, lumineux.</span></div><span class="product-price">2,90 €</span></div>
+          <button type="button" class="add-button" data-add="peach">Ajouter au panier <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="product-card" data-category="frais" data-product="apple" style="--product-bg:#e1eeac;--product-accent:#62884d;--product-ink:#18271a;">
+          <div class="product-picture"><span class="product-flag">FRESH CLUB</span><img src="assets/bottles/apple-cucumber.svg" alt="Illustration 2D de la bouteille Pomme Concombre" loading="lazy" width="400" height="820" /><button type="button" class="quick-view" data-details="apple" aria-label="Voir les détails de Pomme & Concombre">↗</button></div>
+          <div class="product-meta"><div><span class="product-volume">LIQUID. / 350 ML</span><h3>Pomme <span>&</span> Concombre</h3><span class="product-note">Croquant, frais, surprenant.</span></div><span class="product-price">2,90 €</span></div>
+          <button type="button" class="add-button" data-add="apple">Ajouter au panier <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="product-card" data-category="nature" data-product="water" style="--product-bg:#c9e6f8;--product-accent:#398dd5;--product-ink:#182b3d;">
+          <div class="product-picture"><span class="product-flag">BACK TO BASICS</span><img src="assets/bottles/pure-water.svg" alt="Illustration 2D de la bouteille Pure Water" loading="lazy" width="400" height="820" /><button type="button" class="quick-view" data-details="water" aria-label="Voir les détails de Pure Water">↗</button></div>
+          <div class="product-meta"><div><span class="product-volume">LIQUID. / 350 ML</span><h3>Pure <span>Water</span></h3><span class="product-note">Simple, claire, essentielle.</span></div><span class="product-price">2,50 €</span></div>
+          <button type="button" class="add-button" data-add="water">Ajouter au panier <span aria-hidden="true">+</span></button>
+        </article>
+        <div class="collection-tile"><span class="collection-mini">FIND YOUR FLOW. / 2026</span><span class="asterisk-shape" aria-hidden="true">✳</span><strong>GOOD<br />TASTE.<br /><em>GOOD<br />MOOD.</em></strong><a href="#pack">TOUT GOÛTER <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <p class="catalog-disclaimer"><span aria-hidden="true">ⓘ</span> Prix affichés à titre d'exemple pour cette maquette. Tarifs, ingrédients et disponibilité à confirmer avant toute commercialisation.</p>
+    </section>
+
+    <section class="pricing shell" id="tarifs" aria-labelledby="tarifs-title">
+      <div class="pricing-heading"><div><span class="section-kicker">LES FORMATS & PRIX / 02</span><h2 id="tarifs-title">C'EST CLAIR, <em>C'EST LIQUID.</em></h2></div><p>Un prix pour chaque envie. Voici les formats proposés dans cette maquette.</p></div>
+      <div class="pricing-grid"><div class="pricing-option"><span>01 / SAVEURS FRUITÉES & FRAÎCHES</span><strong>2,90 €</strong><p>La bouteille de 350 ml · 4 saveurs au choix</p><a href="#boissons">Choisir une saveur ↗</a></div><div class="pricing-option"><span>02 / PURE WATER</span><strong>2,50 €</strong><p>La bouteille de 350 ml · la simplicité à l'état pur</p><a href="#boissons">Voir Pure Water ↗</a></div><div class="pricing-option featured-price"><span>03 / LE PACK DÉCOUVERTE ✳</span><strong>13,90 €</strong><p>5 bouteilles de 350 ml · une de chaque saveur</p><a href="#pack">Découvrir le pack ↗</a></div></div>
+      <p class="pricing-note">Ces tarifs sont des exemples non contractuels. Aucune vente n'est activée sur cette version.</p>
+    </section>
+
+    <section class="pack-section shell section-space" id="pack" aria-labelledby="pack-title">
+      <div class="pack-content"><span class="pack-eyebrow">LE MEILLEUR PLAN POUR SE LANCER ✳</span><h2 id="pack-title">TOUS LES<br />GOÛTS. <em>UN<br />SEUL PACK.</em></h2><p>Impossible de choisir ? On te comprend. Le pack découverte rassemble nos cinq saveurs pour trouver ton préféré.</p><div class="pack-price"><strong>13,90 €</strong><span>5 bouteilles · 350 ml chacune<br />Prix de démonstration</span></div><button type="button" class="button button-lime pack-button" data-add="discovery">Ajouter le pack <span aria-hidden="true">↗</span></button></div>
+      <div class="pack-visual"><span class="pack-stamp">5<br /><small>SAVEURS</small></span><div class="pack-visual-inner"><img src="assets/bottles/strawberry.svg" alt="" loading="lazy" /><img src="assets/bottles/watermelon-kiwi.svg" alt="" loading="lazy" /><img src="assets/bottles/white-peach.svg" alt="" loading="lazy" /><img src="assets/bottles/apple-cucumber.svg" alt="" loading="lazy" /><img src="assets/bottles/pure-water.svg" alt="" loading="lazy" /></div><div class="pack-graphic" aria-hidden="true">THE<br />WHOLE<br />CREW.</div></div>
+    </section>
+
+    <section class="manifesto" id="histoire" aria-labelledby="story-title"><div class="shell manifesto-inner"><div class="manifesto-head"><span class="section-kicker">NOTRE UNIVERS / 02</span><span class="manifesto-doodle" aria-hidden="true">↘</span></div><div class="manifesto-grid"><h2 id="story-title">LA VIE EST<br />TROP COURTE<br />POUR LE <em>FADE.</em></h2><div class="manifesto-copy"><span class="manifesto-icon" aria-hidden="true">✳</span><p>LIQUID, c'est une invitation à changer de rythme, à choisir selon ton humeur et à mettre un peu plus de couleur dans tes journées.</p><p>Cinq personnalités, une collection, et surtout beaucoup de possibilités.</p><a class="text-link" href="#boissons">Rencontrer les saveurs <span aria-hidden="true">↗</span></a></div></div></div></section>
+
+    <section class="benefits shell section-space" aria-label="Les essentiels LIQUID"><div class="benefit"><span class="benefit-icon" aria-hidden="true">01 ✳</span><h3>5 SAVEURS</h3><p>Pour les envies fruitées, fraîches et tout ce qu'il y a entre les deux.</p></div><div class="benefit"><span class="benefit-icon" aria-hidden="true">02 ↗</span><h3>FORMAT 350 ML</h3><p>Un format facile à emporter, dans la collection que tu préfères.</p></div><div class="benefit"><span class="benefit-icon" aria-hidden="true">03 ◉</span><h3>ZÉRO 3D</h3><p>Des illustrations de bouteilles lisibles et colorées, sans chargement lourd.</p></div></section>
+
+    <section class="faq-section shell section-space" id="faq" aria-labelledby="faq-title"><div class="faq-intro"><span class="section-kicker">ON TE RÉPOND / 03</span><h2 id="faq-title">DES QUESTIONS<span> ?</span></h2><p>Tout ce qu'il faut savoir sur cette version de LIQUID.</p></div><div class="faq-list"><details><summary>Est-ce qu'on peut déjà commander ? <span aria-hidden="true">+</span></summary><p>Pas encore. Cette version est une vitrine interactive : tu peux explorer les produits et préparer un panier, mais aucun paiement ni commande réelle n'est effectué.</p></details><details><summary>Les prix sont-ils définitifs ? <span aria-hidden="true">+</span></summary><p>Non. Les prix de cette démonstration sont fictifs et pourront être modifiés lorsque la grille tarifaire officielle sera disponible.</p></details><details><summary>Où voir les ingrédients et valeurs nutritionnelles ? <span aria-hidden="true">+</span></summary><p>Ces données doivent être fournies et vérifiées avant la mise en vente. Tu retrouveras un emplacement dédié dans la fiche de chaque produit.</p></details><details><summary>Comment seront gérées la livraison et les commandes ? <span aria-hidden="true">+</span></summary><p>Il faudra connecter une solution e-commerce et configurer les frais, zones et délais de livraison avant d'activer le paiement.</p></details></div></section>
+
+    <section class="last-cta shell"><span class="last-icon" aria-hidden="true">✳</span><div><span>UNE DERNIÈRE CHOSE…</span><h2>STAY IN<br />YOUR <em>FLOW.</em></h2><a href="#boissons" class="button button-dark">Voir la collection <span aria-hidden="true">↗</span></a></div><div class="last-cta-bottle"><img src="assets/bottles/watermelon-kiwi.svg" alt="Bouteille LIQUID Pastèque Kiwi" loading="lazy" /></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="shell"><div class="footer-upper"><a class="footer-logo" href="#top" aria-label="LIQUID, retour en haut">LIQUID.</a><div class="footer-links"><div><strong>EXPLORER</strong><a href="#boissons">Les saveurs</a><a href="#pack">Pack découverte</a><a href="#histoire">Notre univers</a></div><div><strong>INFOS</strong><a href="#faq">FAQ</a><a href="#tarifs">Les prix</a><a href="https://github.com/seanvnng/liquid-drinks" target="_blank" rel="noopener noreferrer">Projet GitHub ↗</a></div></div></div><div class="footer-bottom"><span>© <span id="current-year">2026</span> LIQUID. — FIND YOUR FLOW.</span><span>MAQUETTE DE BOUTIQUE — AUCUN ACHAT RÉEL</span><a href="#top">RETOUR EN HAUT ↑</a></div></div></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1" hidden>
+    <div class="drawer-head"><div><span class="drawer-eyebrow">TON SÉLECTEUR DE SAVEURS</span><h2 id="cart-title">MON PANIER<span id="drawer-count"> (0)</span></h2></div><button type="button" class="close-icon" id="close-cart" aria-label="Fermer le panier">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="drawer-foot"><div class="subtotal"><span>Sous-total</span><strong id="cart-subtotal">0,00 €</strong></div><p class="cart-footnote">Démo uniquement : aucun paiement ni commande réelle. Les frais de livraison ne sont pas calculés.</p><button class="checkout-button" type="button" disabled>Paiement bientôt disponible <span aria-hidden="true">↗</span></button><button class="continue-shopping" type="button" id="continue-shopping">Continuer à explorer</button></div>
+  </aside>
+
+  <section class="details-modal" id="details-modal" role="dialog" aria-modal="true" aria-labelledby="details-title" tabindex="-1" hidden><button type="button" class="close-icon details-close" id="close-details" aria-label="Fermer la fiche produit">×</button><div class="details-image" id="details-image"></div><div class="details-copy"><span class="drawer-eyebrow">DÉCOUVRE TA SAVEUR</span><h2 id="details-title"></h2><p id="details-description"></p><dl class="details-facts"><div><dt>Format</dt><dd>350 ml</dd></div><div><dt>Composition</dt><dd>À renseigner</dd></div><div><dt>Nutrition</dt><dd>À renseigner</dd></div></dl><div class="details-purchase"><strong id="details-price"></strong><button type="button" class="button button-dark" id="details-add">Ajouter au panier <span aria-hidden="true">+</span></button></div><p class="details-disclaimer">Tarif et informations produit donnés à titre de démonstration.</p></div></section>
+  <div class="sr-only" aria-live="polite" id="live-message"></div>
+</body>
+</html>
