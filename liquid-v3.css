@@ -22,7 +22,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e3
 .showcase-row{position:absolute;left:3%;right:3%;top:50px;bottom:40px;display:flex;align-items:end;justify-content:space-between;gap:0;z-index:1}
 .bottle{width:18%;height:97%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 14px 10px #0005);transition:transform .28s ease}.bottle:hover{transform:translateY(-12px)}
 .bottle.water{width:16%;height:82%}.bottle.peach{height:95%}.bottle.strawberry{height:96%}.bottle.apple{height:97%}.bottle.melon{width:19%;height:99%}
-.cutout{clip-path:polygon(35% 2%,63% 2%,68% 5%,80% 6%,88% 12%,91% 92%,89% 98%,12% 98%,9% 92%,11% 12%,20% 6%,31% 5%)}
 .hero-end{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-top:22px;font-size:11px;letter-spacing:.08em;line-height:1.5}.hero-end span{font-size:10px;font-weight:800;text-align:right}
 .marquee{overflow:hidden;background:var(--deep);color:var(--lime);font-weight:900;letter-spacing:.16em;font-size:12px;padding:19px 0;white-space:nowrap}.marquee div{width:max-content;animation:marq 24s linear infinite}@keyframes marq{to{transform:translateX(-40%)}}
 .section{padding:105px 0}.section-overline{padding-bottom:20px;border-bottom:1px solid #14372e55}
